@@ -14,6 +14,7 @@ import NeonLean.Pratt
 import NeonLean.AlgebraicAttack
 import NeonLean.WeakKeys
 import NeonLean.ShubSmaleBarrier
+import NeonLean.WienerAttack
 
 #print axioms NeonLean.fromBits_toBits
 #print axioms NeonLean.toBits_injective
@@ -84,3 +85,7 @@ import NeonLean.ShubSmaleBarrier
 #print axioms NeonLean.IntSLP.eval_natAbs_le
 #print axioms NeonLean.neg_shubSmaleSmoothHard_breaks_rsa
 #print axioms NeonLean.neg_shubSmaleSmoothHard_inverts_blum_rabin
+#print axioms NeonLean.evalCFWithTail_eq_linear
+#print axioms NeonLean.evalCFPair_det
+#print axioms NeonLean.legendre_convergent
+#print axioms NeonLean.wienerAttack_breaks_rsa

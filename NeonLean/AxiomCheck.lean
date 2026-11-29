@@ -10,6 +10,7 @@ import NeonLean.Complexity
 import NeonLean.Div
 import NeonLean.Crypto
 import NeonLean.Relativization
+import NeonLean.Pratt
 
 #print axioms NeonLean.fromBits_toBits
 #print axioms NeonLean.toBits_injective
@@ -47,3 +48,11 @@ import NeonLean.Relativization
 #print axioms NeonLean.diagLang_inCoNP_Oracle
 #print axioms NeonLean.relativization_barrier_NP_inter_coNP_ne_P
 #print axioms NeonLean.relativization_collapse_DIV
+#print axioms NeonLean.PrattCert.sound
+#print axioms NeonLean.PrattCert.two_mul_pow_nodeCount_le
+#print axioms NeonLean.PrattCert.nodeCount_lt_two_bitLen
+#print axioms NeonLean.monic_roots_le_deg
+#print axioms NeonLean.exists_primitive_root
+#print axioms NeonLean.PrattCert.complete
+#print axioms NeonLean.DIV_yes_cert_iff
+#print axioms NeonLean.DIV_no_cert_iff

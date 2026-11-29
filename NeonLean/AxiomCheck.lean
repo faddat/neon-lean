@@ -12,6 +12,7 @@ import NeonLean.Crypto
 import NeonLean.Relativization
 import NeonLean.Pratt
 import NeonLean.AlgebraicAttack
+import NeonLean.WeakKeys
 
 #print axioms NeonLean.fromBits_toBits
 #print axioms NeonLean.toBits_injective
@@ -66,3 +67,11 @@ import NeonLean.AlgebraicAttack
 #print axioms NeonLean.hasBoundedDivisor_iff_strassen_bsgs
 #print axioms NeonLean.naiveFactorialSLP_size
 #print axioms NeonLean.naiveFactorialSLP_eval
+#print axioms NeonLean.lcmUpTo_isSmoothMultiple
+#print axioms NeonLean.IsPowersmooth.dvd_lcmUpTo
+#print axioms NeonLean.powMod_eq
+#print axioms NeonLean.pollard_pm1_factors_rsa
+#print axioms NeonLean.pollard_pm1_breaks_rsa
+#print axioms NeonLean.pollard_pm1_powersmooth_breaks_rsa
+#print axioms NeonLean.fermat_steps_exact_bound
+#print axioms NeonLean.fermatFactor_breaks_rsa

@@ -5,4 +5,5 @@ import NeonLean.Crypto
 import NeonLean.Relativization
 import NeonLean.Pratt
 import NeonLean.AlgebraicAttack
+import NeonLean.WeakKeys
 import NeonLean.AxiomCheck

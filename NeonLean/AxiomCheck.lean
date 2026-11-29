@@ -8,6 +8,7 @@
 import NeonLean.Encoding
 import NeonLean.Complexity
 import NeonLean.Div
+import NeonLean.Crypto
 
 #print axioms NeonLean.fromBits_toBits
 #print axioms NeonLean.toBits_injective
@@ -28,3 +29,14 @@ import NeonLean.Div
 #print axioms NeonLean.binarySearchFirst_queries_le_bitLen
 #print axioms NeonLean.div_oracle_finds_least_prime_factor
 #print axioms NeonLean.DIV_k2_inP
+#print axioms NeonLean.factorAll_spec
+#print axioms NeonLean.egcd_spec
+#print axioms NeonLean.modInv_spec
+#print axioms NeonLean.fermat_little_pow
+#print axioms NeonLean.fermat_little
+#print axioms NeonLean.rsa_decrypt_correct
+#print axioms NeonLean.rsaRecoverKey_breaks_rsa
+#print axioms NeonLean.rabin_collision_factors_semiprime
+#print axioms NeonLean.crtCombine_spec
+#print axioms NeonLean.blum_prime_sqrt_correct
+#print axioms NeonLean.rabinInvertBlum_inverts

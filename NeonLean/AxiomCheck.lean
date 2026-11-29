@@ -9,6 +9,7 @@ import NeonLean.Encoding
 import NeonLean.Complexity
 import NeonLean.Div
 import NeonLean.Crypto
+import NeonLean.Relativization
 
 #print axioms NeonLean.fromBits_toBits
 #print axioms NeonLean.toBits_injective
@@ -40,3 +41,9 @@ import NeonLean.Crypto
 #print axioms NeonLean.crtCombine_spec
 #print axioms NeonLean.blum_prime_sqrt_correct
 #print axioms NeonLean.rabinInvertBlum_inverts
+#print axioms NeonLean.enumSpec_surjective
+#print axioms NeonLean.diagLang_not_inP_Oracle
+#print axioms NeonLean.diagLang_inNP_Oracle
+#print axioms NeonLean.diagLang_inCoNP_Oracle
+#print axioms NeonLean.relativization_barrier_NP_inter_coNP_ne_P
+#print axioms NeonLean.relativization_collapse_DIV

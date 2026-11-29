@@ -15,6 +15,7 @@ import NeonLean.AlgebraicAttack
 import NeonLean.WeakKeys
 import NeonLean.ShubSmaleBarrier
 import NeonLean.WienerAttack
+import NeonLean.WilliamsAttack
 
 #print axioms NeonLean.fromBits_toBits
 #print axioms NeonLean.toBits_injective
@@ -89,3 +90,11 @@ import NeonLean.WienerAttack
 #print axioms NeonLean.evalCFPair_det
 #print axioms NeonLean.legendre_convergent
 #print axioms NeonLean.wienerAttack_breaks_rsa
+#print axioms NeonLean.lucasV_add
+#print axioms NeonLean.lucasVMod_eq
+#print axioms NeonLean.euler_criterion_nonresidue
+#print axioms NeonLean.quadInt_frobenius_nqr
+#print axioms NeonLean.lucasV_mul_succ_mod_prime
+#print axioms NeonLean.williams_pp1_factors_rsa
+#print axioms NeonLean.williams_pp1_breaks_rsa
+#print axioms NeonLean.williams_pp1_powersmooth_breaks_rsa

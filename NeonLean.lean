@@ -8,4 +8,5 @@ import NeonLean.AlgebraicAttack
 import NeonLean.WeakKeys
 import NeonLean.ShubSmaleBarrier
 import NeonLean.WienerAttack
+import NeonLean.WilliamsAttack
 import NeonLean.AxiomCheck

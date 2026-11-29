@@ -11,6 +11,7 @@ import NeonLean.Div
 import NeonLean.Crypto
 import NeonLean.Relativization
 import NeonLean.Pratt
+import NeonLean.AlgebraicAttack
 
 #print axioms NeonLean.fromBits_toBits
 #print axioms NeonLean.toBits_injective
@@ -56,3 +57,12 @@ import NeonLean.Pratt
 #print axioms NeonLean.PrattCert.complete
 #print axioms NeonLean.DIV_yes_cert_iff
 #print axioms NeonLean.DIV_no_cert_iff
+#print axioms NeonLean.factorial_isSmoothMultiple
+#print axioms NeonLean.hasBoundedDivisor_iff_gcd_smoothMultiple
+#print axioms NeonLean.hasBoundedDivisor_iff_gcd_smoothMultiple_mod
+#print axioms NeonLean.slpDivOracle_correct
+#print axioms NeonLean.modSLP_breaks_rsa
+#print axioms NeonLean.strassen_factorial_bsgs
+#print axioms NeonLean.hasBoundedDivisor_iff_strassen_bsgs
+#print axioms NeonLean.naiveFactorialSLP_size
+#print axioms NeonLean.naiveFactorialSLP_eval
